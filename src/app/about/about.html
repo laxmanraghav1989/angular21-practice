@@ -1,0 +1,9 @@
+<form [formGroup]="userDetails" (ngSubmit)="onSubmit()">
+    <span>user</span>
+    <input formControlName="name" type="text"><br><br>
+    <span>Password</span>
+    <input formControlName="password" type="text">
+
+    <button>Submit</button>
+
+</form>

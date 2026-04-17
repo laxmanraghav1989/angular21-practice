@@ -1,0 +1,11 @@
+<p>{{user}}</p>
+<button (click)="userAction()">ClickData</button>
+
+<form [formGroup]="userForm" (ngSubmit)="onSubmit()">
+    <span>username</span>
+    <input formControlName="name" type="text"><br><br>
+    <span>password</span>
+    <input formControlName="password" type="text"><br>
+
+    <button type="submit">Submit</button>
+</form>
